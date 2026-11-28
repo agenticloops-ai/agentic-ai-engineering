@@ -145,7 +145,7 @@ class ResearchAgent:
     def __init__(
         self,
         client: Any,
-        model: str = "claude-sonnet-4-5-20250929",
+        model: str = "claude-sonnet-4-6",
         knowledge_base: list[dict] | None = None,
     ) -> None:
         self.client = client

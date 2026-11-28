@@ -129,7 +129,7 @@ class LLMJudge:
     def __init__(
         self,
         client: anthropic.Anthropic,
-        model: str = "claude-sonnet-4-5-20250929",
+        model: str = "claude-sonnet-4-6",
     ) -> None:
         self.client = client
         self.model = model

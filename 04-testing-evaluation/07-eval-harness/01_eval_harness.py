@@ -52,9 +52,9 @@ MODE_OPTIONS = [
 ]
 
 AVAILABLE_MODELS = [
-    "claude-sonnet-4-5-20250929",
+    "claude-sonnet-4-6",
     "claude-haiku-4-5-20251001",
-    "claude-opus-4-0-20250514",
+    "claude-opus-4-6",
 ]
 
 

@@ -23,7 +23,7 @@ class ResearchAssistant:
         self,
         client: anthropic.Anthropic,
         knowledge_base: list[dict[str, Any]] | None = None,
-        model: str = "claude-sonnet-4-5-20250929",
+        model: str = "claude-sonnet-4-6",
     ) -> None:
         self.client = client
         self.knowledge_base = knowledge_base if knowledge_base is not None else KNOWLEDGE_BASE

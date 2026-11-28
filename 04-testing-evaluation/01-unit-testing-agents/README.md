@@ -74,7 +74,7 @@ The key to testable agents is **injecting the LLM client** instead of creating i
 class ToolUseAgent:
     """Tool-use agent with dependency injection for testability."""
 
-    def __init__(self, client: Any, model: str = "claude-sonnet-4-5-20250929") -> None:
+    def __init__(self, client: Any, model: str = "claude-sonnet-4-6") -> None:
         self.client = client  # Injected — can be a mock in tests
         self.model = model
 ```

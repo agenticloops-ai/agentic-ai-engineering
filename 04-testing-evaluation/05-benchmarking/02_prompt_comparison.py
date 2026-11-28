@@ -60,7 +60,7 @@ PROMPT_STRATEGIES = {
 }
 
 # Default model for prompt comparison — isolate the prompt variable
-DEFAULT_MODEL = "claude-sonnet-4-5-20250929"
+DEFAULT_MODEL = "claude-sonnet-4-6"
 COST_PER_INPUT = 3.0  # dollars per 1M tokens
 COST_PER_OUTPUT = 15.0  # dollars per 1M tokens
 
