@@ -20,7 +20,7 @@ DEFAULT_CONFIGS: list[dict[str, Any]] = [
     },
     {
         "name": "claude-sonnet",
-        "model": "claude-sonnet-4-5-20250929",
+        "model": "claude-sonnet-4-6",
         "avg_latency_ms": 1500.0,
         "cost_per_1k_input": 0.003,
         "cost_per_1k_output": 0.015,
@@ -28,7 +28,7 @@ DEFAULT_CONFIGS: list[dict[str, Any]] = [
     },
     {
         "name": "claude-opus",
-        "model": "claude-opus-4-0-20250514",
+        "model": "claude-opus-4-6",
         "avg_latency_ms": 3000.0,
         "cost_per_1k_input": 0.015,
         "cost_per_1k_output": 0.075,

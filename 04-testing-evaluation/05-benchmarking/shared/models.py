@@ -45,7 +45,7 @@ class BenchmarkConfig:
 
 # Default model configurations
 MODEL_CONFIGS = [
-    ModelConfig("Claude Sonnet", "anthropic", "claude-sonnet-4-5-20250929", 3.0, 15.0),
+    ModelConfig("Claude Sonnet", "anthropic", "claude-sonnet-4-6", 3.0, 15.0),
     ModelConfig("Claude Haiku", "anthropic", "claude-haiku-4-5-20251001", 0.80, 4.0),
     ModelConfig("GPT-4.1 mini", "openai", "gpt-4.1-mini", 0.40, 1.60),
 ]

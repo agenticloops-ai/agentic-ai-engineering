@@ -21,7 +21,7 @@ class ToolUseAgent:
     def __init__(
         self,
         client: Any,
-        model: str = "claude-sonnet-4-5-20250929",
+        model: str = "claude-sonnet-4-6",
         max_iterations: int = 10,
         tools: list[dict[str, Any]] | None = None,
     ) -> None:

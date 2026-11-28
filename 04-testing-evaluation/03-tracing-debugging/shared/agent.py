@@ -16,7 +16,7 @@ from shared.tracer import TraceCollector
 
 logger = setup_logging(__name__)
 
-MODEL = "claude-sonnet-4-5-20250929"
+MODEL = "claude-sonnet-4-6"
 
 
 class TracedResearchAssistant:
